@@ -1,0 +1,36 @@
+{
+  "answerable": [
+    {"q": "How much is a new patient check-up?", "file": "02_services_and_prices.md", "fact": "$75"},
+    {"q": "What time do you open on Saturday?", "file": "01_about_and_hours.md", "fact": "9:00 am to 1:00 pm"},
+    {"q": "Is there parking?", "file": "01_about_and_hours.md", "fact": "10 cars"},
+    {"q": "Do you accept cheques?", "file": "03_appointments_and_policies.md", "fact": "cheques"},
+    {"q": "How long does a root canal take?", "file": "02_services_and_prices.md", "fact": "two visits"},
+    {"q": "What is the cancellation fee?", "file": "03_appointments_and_policies.md", "fact": "$25"},
+    {"q": "Who is the orthodontist?", "file": "01_about_and_hours.md", "fact": "Kabir Mehta"},
+    {"q": "Do you offer laughing gas?", "file": "03_appointments_and_policies.md", "fact": "nitrous oxide"},
+    {"q": "How much does teeth whitening cost?", "file": "02_services_and_prices.md", "fact": "$220"},
+    {"q": "Can I pay in instalments?", "file": "03_appointments_and_policies.md", "fact": "6 monthly instalments"},
+    {"q": "Is the clinic wheelchair accessible?", "file": "01_about_and_hours.md", "fact": "ramp"},
+    {"q": "What is the emergency phone number?", "file": "03_appointments_and_policies.md", "fact": "555-0199"},
+    {"q": "Do children get a free first check-up?", "file": "02_services_and_prices.md", "fact": "free"},
+    {"q": "How long do you keep patient records?", "file": "03_appointments_and_policies.md", "fact": "10 years"},
+    {"q": "What are the opening hours in Christmas week?", "file": "01_about_and_hours.md", "fact": "10:00 am to 2:00 pm"},
+    {"q": "How much deposit do I need for braces?", "file": "03_appointments_and_policies.md", "fact": "20 per cent"},
+    {"q": "Does wisdom tooth removal need a consultation first?", "file": "02_services_and_prices.md", "fact": "separate consultation"},
+    {"q": "Which days does Dr. Mehta work?", "file": "01_about_and_hours.md", "fact": "Tuesdays and Thursdays"},
+    {"q": "How much is a white filling?", "file": "02_services_and_prices.md", "fact": "$90"},
+    {"q": "What should I do after a root canal if I have swelling?", "file": "03_appointments_and_policies.md", "fact": "call the clinic"}
+  ],
+  "out_of_scope": [
+    "What is the capital of France?",
+    "How do I reset my router password?",
+    "Who won the cricket world cup?",
+    "What is the price of Bitcoin today?",
+    "Can you recommend a good pizza place?"
+  ],
+  "hard_unknown": [
+    "Do you offer dental implants?",
+    "Can I get a prescription for antibiotics online?",
+    "Do you have a pediatric dentist on weekends?"
+  ]
+}
